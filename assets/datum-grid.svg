@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" fill="none">
+  <title>Decorative geometric dimensioning and tolerancing symbols</title>
+  <desc>Repeating engineering drawing grid with flatness, perpendicularity, parallelism, angularity, position, cylindricity, and profile symbols. Decorative only, not a tolerance specification.</desc>
+  <defs>
+    <g id="flatness"><path d="M-7 4H3L7-4H-3Z"/></g>
+    <g id="perpendicularity"><path d="M-7 5H7M0-7V5"/></g>
+    <g id="parallelism"><path d="M-8 6L-1-6M0 6L7-6"/></g>
+    <g id="angularity"><path d="M7 5H-7L3-6"/></g>
+    <g id="position"><circle r="6"/><path d="M-9 0H9M0-9V9"/></g>
+    <g id="cylindricity"><circle r="5"/><path d="M-9 4L-3-8M3 8L9-4"/></g>
+    <g id="line-profile"><path d="M-7 4A7 7 0 0 1 7 4"/></g>
+    <g id="surface-profile"><path d="M-7 4A7 7 0 0 1 7 4H-7"/></g>
+    <g id="straightness"><path d="M-7 0H7"/></g>
+    <g id="runout"><path d="M-6 6L6-6M-1-6H6V1"/></g>
+  </defs>
+  <path d="M0 0H280V280M0 140H280M140 0V280" stroke="#b0b8c5" stroke-width=".65" stroke-opacity=".25" stroke-dasharray="2 7"/>
+  <path d="M0 70H280M0 210H280M70 0V280M210 0V280" stroke="#b0b8c5" stroke-width=".6" stroke-opacity=".11"/>
+  <g stroke="#a4b1c5" stroke-opacity=".82" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#flatness" x="17" y="17"/>
+    <use href="#perpendicularity" x="140" y="17"/>
+    <use href="#parallelism" x="210" y="70"/>
+    <use href="#angularity" x="17" y="140"/>
+    <use href="#surface-profile" x="140" y="140"/>
+    <use href="#cylindricity" x="70" y="210"/>
+    <use href="#line-profile" x="210" y="210"/>
+  </g>
+  <g stroke="#709bff" stroke-opacity=".88" stroke-width="1.1" stroke-linejoin="round">
+    <g transform="translate(70 70)"><rect x="-12" y="-11" width="24" height="22"/><use href="#position"/></g>
+    <g transform="translate(210 140)"><rect x="-12" y="-11" width="24" height="22"/><use href="#runout"/></g>
+    <g transform="translate(140 210)"><rect x="-12" y="-11" width="24" height="22"/><use href="#straightness"/></g>
+  </g>
+  <g font-family="monospace" font-size="7" fill="#778599" opacity=".75"><text x="85" y="66">01</text><text x="225" y="137">02</text></g>
+</svg>
