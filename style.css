@@ -188,4 +188,4 @@ html,body{overflow-x:clip}
 
 /* V12 — supplied isometric project CAD image, styled to match graphite panels. */
 .project-card figure.aircraft-iso{isolation:isolate;background-color:#15171b;background-image:linear-gradient(#7894c00e 1px,transparent 1px),linear-gradient(90deg,#7894c00e 1px,transparent 1px);background-size:22px 22px}
-.project-card figure.aircraft-iso>img{background:transparent;filter:invert(1) hue-rotate(180deg) saturate(.75) brightness(1.4) contrast(1.16);mix-blend-mode:screen;padding:12px}
+.project-card figure.aircraft-iso>img{background:transparent;filter:grayscale(1) invert(1) contrast(1.14) brightness(.64);mix-blend-mode:screen;padding:12px}

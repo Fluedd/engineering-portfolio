@@ -27,3 +27,6 @@ The aerospace project card uses Eddy's supplied isometric CAD wireframe screensh
 
 ## V13 — GD&T drawing field
 The animated datum tile now uses original vector GD&T glyphs instead of X/O and generic cross markers. Flatness, perpendicularity, parallelism, angularity, position, cylindricity, line/surface profile, straightness and circular runout are represented as decorative drafting symbols. All pages inherit the same background; contour geometry, motion toggle, reduced-motion support, isometric CAD project image and the section 02 interface explorer are preserved. No dimensional tolerances are implied.
+
+## V16 — Original V10 black/blue art direction with updated experience
+Restores the dark graphite and electric-blue layout and kinetic motion of V10 (no chrome stylesheet). Retains the V12/V13 case-study architecture explorer, GD&T background and the supplied isometric aircraft CAD asset. The aircraft wireframe uses muted silver-grey strokes on the same dark engineering panel as the other wireframes; source CAD imagery is unchanged. Go Oil (July–August 2026) replaces the former independent automotive technician entry. YMCA and Tokyo 1 leadership/customer service entries are expanded and the UBC student design-team roles and finalist results are included from the updated résumé.
